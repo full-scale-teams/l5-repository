@@ -22,6 +22,13 @@ trait CacheableRepository
     protected $cacheRepository = null;
 
     /**
+     * Set by skipCache(); declared so it is not a dynamic property.
+     *
+     * @var bool
+     */
+    protected $cacheSkip = false;
+
+    /**
      * Set Cache Repository
      *
      * @param CacheRepository $repository
